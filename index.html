@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>박진현 | Jinhyun Park</title>
+  <style>
+    :root { --bg: #121212; --text: #e6e3de; --dim: #9a958e; --line: #2a2826; --accent: #d9a441; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+           font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    a { color: var(--accent); }
+    header h1 { font-size: 2.4rem; margin: 0; letter-spacing: -0.02em; }
+    header .sub { color: var(--dim); margin: 4px 0 20px; }
+    nav a { color: var(--text); text-decoration: none; margin-right: 18px; border-bottom: 1px solid var(--line); }
+    nav a:hover { border-color: var(--accent); }
+    section { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 28px; }
+    h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent); margin: 0 0 16px; }
+    h3 { margin: 0; font-size: 1.15rem; }
+    .project { margin-bottom: 32px; }
+    .project .when { color: var(--dim); font-size: 0.9rem; }
+    .project ul { margin: 8px 0; padding-left: 20px; }
+    .tech { font-family: ui-monospace, Menlo, monospace; font-size: 0.82rem; color: var(--dim); }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--dim); font-weight: normal; font-size: 0.9rem; }
+    dl { display: grid; grid-template-columns: 7em 1fr; gap: 6px 16px; margin: 0; }
+    dt { color: var(--dim); }
+    dd { margin: 0; }
+    .top { display: inline-block; margin-top: 40px; }
+  </style>
+</head>
+<body>
+<main>
+
+  <header id="top">
+    <h1>박진현 <span style="color:var(--dim);font-weight:normal">Jinhyun Park</span></h1>
+    <p class="sub">한국외국어대학교 컴퓨터공학 · 만들면서 배우는 학생</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      필요한 도구가 없으면 직접 만들어 쓰는 편입니다. 공부 습관을 기록하는 앱이 필요해서 레벨업 기록장을 만들었고,
+      말로 일정을 넣고 싶어서 음성 비서 "이디"를 만들어 매일 쓰고 있습니다.
+    </p>
+    <p>좌우명은 <strong>칠전팔기</strong>입니다. 처음부터 잘 되는 것보다 고쳐 가며 끝까지 가는 걸 좋아합니다.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills &amp; Interests</h2>
+    <dl>
+      <dt>언어</dt><dd>Python, JavaScript, HTML/CSS</dd>
+      <dt>다뤄 본 것</dt><dd>Three.js(3D 웹), Whisper(음성 인식), MediaPipe(자세 인식), yfinance(주식 데이터)</dd>
+      <dt>도구</dt><dd>macOS 터미널, Git, Claude Code(AI 코딩 도구)</dd>
+      <dt>관심</dt><dd>AI 비서, 3D 웹, 데이터 분석</dd>
+      <dt>취미</dt><dd>볼링(최고 212점), 헬스, 기타, 칵테일 만들기</dd>
+      <dt>좋아하는 것</dt><dd>영화 &lt;매트릭스&gt;, 펑크·발라드·EDM</dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <table>
+      <tr><th>기간</th><th>학교 / 활동</th><th>비고</th></tr>
+      <tr><td>2025 – 현재</td><td>한국외국어대학교</td><td>컴퓨터공학</td></tr>
+      <tr><td>2026</td><td>학과 조교</td><td>클러스터 계정 관리</td></tr>
+    </table>
+    <p class="tech">이번 학기: 알고리즘, 기계학습, 웹프로그래밍, 확률과통계</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>이디(EDI): 개인 음성 AI 비서</h3>
+      <p class="when">2026 · 개인 프로젝트 · 매일 사용 중</p>
+      <p>"이디"라고 부르면 대답하는 Mac 상주 비서입니다. 제 목소리일 때만 반응합니다.</p>
+      <ul>
+        <li>말로 일정·알림 등록, 아침 브리핑, 길찾기, 음악 재생</li>
+        <li>목소리 인식: 등록한 제 목소리와 비교해서 다른 사람 말은 무시</li>
+        <li>카메라로 졸음·자리 비움 확인, 스쿼트·푸시업 개수와 자세 체크</li>
+        <li>막힌 문제가 있을 때 화면을 보고 설명해 주는 기능</li>
+        <li>날짜 해석 같은 핵심 기능을 자체 테스트(<code>edi.py test</code>)로 점검</li>
+      </ul>
+      <p class="tech">Python · Whisper · Resemblyzer · MediaPipe · HTTP 서버 직접 구현 · Claude API</p>
+    </div>
+
+    <div class="project">
+      <h3>이디 3D 월드</h3>
+      <p class="when">2026 · 이디 웹 화면</p>
+      <p>이디의 웹 화면을 3D로 만들었습니다. 지구본에서 나라, 도시로 들어가는 구조입니다.</p>
+      <ul>
+        <li>3D 아바타(VRM)가 화면에서 이디 역할</li>
+        <li>14개 도시에 도쿄타워, 동방명주, 엠파이어 스테이트 빌딩 같은 랜드마크와 바다·강·다리 불빛</li>
+        <li>OpenStreetMap 데이터로 실제 다리 위치에 맞춰 배치(인천대교 등)</li>
+      </ul>
+      <p class="tech">JavaScript · Three.js · VRM · OpenStreetMap</p>
+    </div>
+
+    <div class="project">
+      <h3>주식 섹터 분석</h3>
+      <p class="when">2026 · 이디 기능</p>
+      <p>"삼성전자 팔아볼까?"라고 물으면 가격·지표·뉴스·공시를 모아서 근거를 보여줍니다. 결론은 내리지 않고 판단은 제가 합니다.</p>
+      <ul>
+        <li>과거에 비슷했던 상황 뒤 20거래일 수익률 비교</li>
+        <li>주요 언론사 뉴스만 골라 원문 링크 제공</li>
+      </ul>
+      <p class="tech">Python · yfinance · 백테스트</p>
+    </div>
+
+    <div class="project">
+      <h3>레벨업 기록장</h3>
+      <p class="when">2026 · 웹앱</p>
+      <p>공부와 생활 습관을 하면 경험치(XP)가 쌓이고 레벨이 오르는 RPG풍 기록 앱입니다.</p>
+      <ul>
+        <li>할 일과 버킷리스트가 3D 월드의 몬스터로 나오고, 해치우면 달성</li>
+        <li>빌드 도구 없이 HTML·CSS·바닐라 JS만으로 기능별 파일 구조로 정리</li>
+      </ul>
+      <p class="tech">HTML · CSS · JavaScript · Three.js</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:jinhyun0519@hufs.ac.kr">jinhyun0519@hufs.ac.kr</a></li>
+      <li>GitHub: <a href="https://github.com/jinhyun0519-create" target="_blank" rel="noopener">github.com/jinhyun0519-create</a></li>
+    </ul>
+    <a class="top" href="#top">Back to Top ↑</a>
+  </section>
+
+</main>
+</body>
+</html>
